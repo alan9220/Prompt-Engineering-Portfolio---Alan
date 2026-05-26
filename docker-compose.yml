@@ -1,0 +1,2 @@
+# Run from repo root:
+#   docker compose -f projects/agent-ops-platform/docker-compose.yml up --build
